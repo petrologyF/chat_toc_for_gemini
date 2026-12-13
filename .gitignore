@@ -1,0 +1,13 @@
+# OS artifacts
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Build / Package artifacts
+*.zip
+*.crx
+*.pem
